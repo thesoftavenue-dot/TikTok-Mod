@@ -48,6 +48,7 @@ html, body { margin: 0; padding: 0; background: #0B0F1C; }
 .ttm .skicker { color: #25F4EE; font-size: 12px; font-weight: 800; letter-spacing: 2px; margin-bottom: 10px; }
 .ttm h2.stitle { font-size: 26px; font-weight: 700; margin-bottom: 18px; letter-spacing: -.5px; }
 .ttm .body-txt p { margin-bottom: 14px; color: #C6CEDF; }
+.ttm .body-txt a, .ttm details.faq .a a { color: #25F4EE; }
 .ttm .chlog { list-style: none; margin: 16px 0 20px; }
 .ttm .chlog li { background: #141B2E; border: 1px solid #26314F; border-radius: 14px; padding: 14px 18px 14px 46px; margin-bottom: 10px; position: relative; color: #C6CEDF; font-size: 14.5px; }
 .ttm .chlog li::before { content: "✓"; position: absolute; left: 18px; top: 14px; color: #25F4EE; font-weight: 900; }
