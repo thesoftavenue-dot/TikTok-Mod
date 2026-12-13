@@ -184,3 +184,16 @@ html, body { margin: 0; padding: 0; background: #0B0F1C; }
 .ttm .shot { margin: 18px auto 22px; max-width: 430px; }
 .ttm .shot img { width: 100%; border-radius: 16px; border: 1px solid #26314F; display: block; }
 .ttm .shot figcaption { font-size: 13px; color: #8B96B5; text-align: center; margin-top: 8px; line-height: 1.5; }
+
+/* seo fixes 2026-12-14: pros/cons lists, figures, specs table */
+.ttm .fx-list { list-style: none; margin: 4px 0 0; }
+.ttm .fx-list li { position: relative; padding-left: 30px; margin-bottom: 12px; font-size: 14.5px; color: #C6CEDF; line-height: 1.6; }
+.ttm .fx-list li:last-child { margin-bottom: 0; }
+.ttm .fx-list li b { color: #F2F4FA; }
+.ttm .fx-list li::before { position: absolute; left: 0; top: 0; font-weight: 900; }
+.ttm .fx-plus li::before { content: "✓"; color: #25F4EE; }
+.ttm .fx-minus li::before { content: "—"; color: #FE2C55; }
+.ttm .fx-fig { margin: 0 0 24px; }
+.ttm .fx-fig img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid #26314F; }
+.ttm .fx-specs td:first-child { color: #8B96B5; font-weight: 700; white-space: nowrap; }
+.ttm .fx-specs td:last-child { color: #F2F4FA; font-weight: 700; }
